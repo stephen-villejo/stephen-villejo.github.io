@@ -51,7 +51,7 @@ Selected Conference Presentations
 * **6th Spatial Statistics Conference**, University of Colorado Boulder, USA, 18--21 July 2023. 
 * **24th International Conference on Computational Statistics**, University of Bologna, Italy, 23--26 August 2022.
 * **10th International Workshop on Spatio-Temporal Modelling**, University of Lleida, Spain, 1--3 June 2022.
-* 12th International Conference of the ERCIM WG on Computational and Methodological Statistics, University of London, United Kingdom, 14--16 December 2019.
+* **12th International Conference of the ERCIM WG on Computational and Methodological Statistics**, University of London, United Kingdom, 14--16 December 2019.
 
 
 Teaching
