@@ -32,6 +32,10 @@ Publications
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
   
+Grants
+======
+* **Predicting the impact of climate change on morbidity from Dengue in Brazil.** Wellcome Trust iTPA Springboard, May--July 2024. Co-Investigators: Dr Glenna Nightingale, Dr Luciana Brondi, Dr Claudio Maierovitch P. Henriques, Dr Noely de Moura, Dr Ewelina Rydzewska-Fazekas, Dr Emanuele Giorgi.
+
 Talks
 ======
   <ul>{% for post in site.talks reversed %}
@@ -44,10 +48,6 @@ Teaching
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
   
-* 2015 -- 2016: Research Associate
-  * 2015 Survey of Agrarian Reform Beneficiaries, a project commissioned by the Department of Agrarian Reform of the Executive Department of the Republic of the Philippines
-  * Supervisor: Professor Erniel [Barrios](https://scholar.google.com/citations?user=pQkAfg8AAAAJ&hl=en&oi=ao)
-
 Earlier Research Experience
 ======
 * 2015 -- 2016: Research Associate
