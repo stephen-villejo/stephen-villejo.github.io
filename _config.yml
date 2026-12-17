@@ -87,13 +87,14 @@ publication_category:
   books:
     title: 'Books'
   manuscripts:
-    title: 'Journal Articles'    
+    title: 'Journal Articles'   
+  software:
+    title: 'Software' 
   arxiv: 
     title: 'arXiv Papers'
   conferences:
     title: 'Conference Papers'
-  software:
-    title: 'Software'
+
 
 # Site Settings
 teaser                   :  # filename of teaser fallback teaser image placed in /images/ for social media previews
