@@ -15,25 +15,16 @@ Education
 * M.S. in Statistics, University of the Philippines, 2015
 * B.S. in Statistics, University of the Philippines, 2013
 
-Work experience
+Academic Appointments
 ======
-* 2013 -- 2025: Teaching faculty
-  * University of the Philippines Diliman
+* 2025 -- Present: Postdoctoral Research Associate
+  * Department of Epidemiology and Biostatistics, School of Public Health, Faculty of Medicine, Imperial College London
+* 2020 -- 2025: MacLaurin Scholar
+  * School of Mathematics and Statistics, University of Glasgow
+  * Appointed as a part-time, fixed-term research-track employee and PhD scholar under the University of Glasgow’s MacLaurin Scholarship scheme.
+* 2013 -- 2025: Teaching Faculty
+  * School of Statistics, University of the Philippines Diliman
   * Duties includes: contribute in teaching, administrative, and extension work
-
-* 2015 -- 2016: Research Associate
-  * 2015 Survey of Agrarian Reform Beneficiaries, a project commissioned by the Department of Agrarian Reform of the Executive Department of the Republic of the Philippines
-  * Supervisor: Professor Erniel [Barrios](https://scholar.google.com/citations?user=pQkAfg8AAAAJ&hl=en&oi=ao)
-
-* 2014 -- 2015: Research Assistant
-  * A Rapid Assessment of the Agriculture and Fisheries Modernization Act (AFMA) (Phase 1 Evaluation), a project under the Development Academy of the
-Philippines and commissioned by the Department of Agriculture of the Executive Department of the Republic of the Philippines
-  * Supervisor: Professor Erniel Barrios
-
-* 2012 -- 2013: Research Assistant
-  *  Information Communication Technology (ICT) Industry Mapping Project, a project commissioned by the Department of Science and Technology - Information and Communications Technology Office, now the Department of Information and Communications Technology of the Executive Department of the Republic of the Philippines
-  * Supervisor: Professor Erniel Barrios
-
 
 Publications
 ======
@@ -53,4 +44,21 @@ Teaching
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
   
+* 2015 -- 2016: Research Associate
+  * 2015 Survey of Agrarian Reform Beneficiaries, a project commissioned by the Department of Agrarian Reform of the Executive Department of the Republic of the Philippines
+  * Supervisor: Professor Erniel [Barrios](https://scholar.google.com/citations?user=pQkAfg8AAAAJ&hl=en&oi=ao)
+
+Earlier Research Experience
+======
+* 2015 -- 2016: Research Associate
+  * 2015 Survey of Agrarian Reform Beneficiaries
+  * Department of Agrarian Reform, Philippines
+
+* 2014 -- 2015: Research Assistant
+  * A Rapid Assessment of the Agriculture and Fisheries Modernization Act (AFMA) (Phase 1 Evaluation), Development Academy of the Philippines  
+  * Commissioned by the Department of Agriculture of the Executive Department of the Republic of the Philippines
+
+* 2012 -- 2013: Research Assistant
+  * Information Communication Technology (ICT) Industry Mapping Project
+  * Commissioned by the Department of Science and Technology - Information and Communications Technology Office, now the Department of Information and Communications Technology of the Executive Department of the Republic of the Philippines
 
