@@ -34,7 +34,7 @@ Publications
   
 Grants
 ======
-* **Predicting the impact of climate change on morbidity from Dengue in Brazil.** Wellcome Trust iTPA Springboard, May--July 2024. Co-Investigators: Dr Glenna Nightingale, Dr Luciana Brondi, Dr Claudio Maierovitch P. Henriques, Dr Noely de Moura, Dr Ewelina Rydzewska-Fazekas, Dr Emanuele Giorgi.
+* Predicting the impact of climate change on morbidity from Dengue in Brazil. Wellcome Trust iTPA Springboard, May--July 2024. Co-Investigators: Dr Glenna Nightingale, Dr Luciana Brondi, Dr Claudio Maierovitch P. Henriques, Dr Noely de Moura, Dr Ewelina Rydzewska-Fazekas, Dr Emanuele Giorgi.
 
 Talks
 ======
