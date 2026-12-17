@@ -92,6 +92,8 @@ publication_category:
     title: 'arXiv Papers'
   conferences:
     title: 'Conference Papers'
+  software:
+    title: 'Software'
 
 # Site Settings
 teaser                   :  # filename of teaser fallback teaser image placed in /images/ for social media previews
